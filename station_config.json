@@ -1,0 +1,16 @@
+{
+  "folder": "pozo_de_la_espuela",
+  "station_id": 161079,
+  "station_uuid": "d425063e-9483-4bad-8f6f-43a4c6c6ab4f",
+  "name": "Pozo de la Espuela",
+  "short_name": "GL05 Pozo Espuela",
+  "city": "Pozo de la Espuela",
+  "province": "Salta",
+  "location_label": "Pozo de la Espuela, Salta",
+  "latitude": -24.656065,
+  "longitude": -63.921684,
+  "elevation_m": 362,
+  "model": "Davis Vantage Pro2 (WeatherLink Live)",
+  "gateway_type": "WeatherLink Live",
+  "weatherlink_url": "https://www.weatherlink.com/browse/d425063e-9483-4bad-8f6f-43a4c6c6ab4f"
+}
