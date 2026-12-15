@@ -995,10 +995,10 @@
     "hora_max": "12:45",
     "temp_min": 22.6,
     "hora_min": "07:00",
-    "hum_media": 83.3,
+    "hum_media": 83.4,
     "hum_max": 91.1,
     "hum_min": 70.7,
-    "presion_med": 1008.0,
+    "presion_med": 1008.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1306,
@@ -1009,6 +1009,6 @@
     "dir_dom": "S",
     "grados_calor": 0.0,
     "grados_frio": 5.9,
-    "registros": 94
+    "registros": 95
   }
 ]
