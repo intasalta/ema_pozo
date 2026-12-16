@@ -1013,7 +1013,7 @@
   },
   {
     "fecha": "2026-12-15",
-    "temp_media": 25.8,
+    "temp_media": 25.7,
     "temp_max": 31.8,
     "hora_max": "16:00",
     "temp_min": 20.6,
@@ -1031,7 +1031,7 @@
     "hora_rafaga": "08:00",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 7.2,
-    "registros": 92
+    "grados_frio": 7.3,
+    "registros": 93
   }
 ]
