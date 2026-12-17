@@ -1070,14 +1070,14 @@
     "presion_med": 1007.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 279,
+    "rad_solar_max": 334,
     "et_mm": 0.33,
-    "viento_med": 5.7,
-    "rafaga_max": 25.7,
-    "hora_rafaga": "08:00",
+    "viento_med": 6.0,
+    "rafaga_max": 32.2,
+    "hora_rafaga": "08:15",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 2.2,
-    "registros": 34
+    "grados_frio": 2.3,
+    "registros": 35
   }
 ]
