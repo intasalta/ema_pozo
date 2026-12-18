@@ -16469,13 +16469,13 @@
   },
   {
     "fecha": "2026-12-18",
-    "temp_media": 27.7,
+    "temp_media": 27.6,
     "temp_max": 28.7,
     "hora_max": "00:00",
     "temp_min": 25.8,
-    "hora_min": "02:15",
-    "hum_media": 71.0,
-    "hum_max": 77.3,
+    "hora_min": "02:30",
+    "hum_media": 71.6,
+    "hum_max": 77.7,
     "hum_min": 66.9,
     "presion_med": 1003.3,
     "lluvia_mm": 0.0,
@@ -16487,7 +16487,7 @@
     "hora_rafaga": "00:30",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 1.1,
-    "registros": 10
+    "grados_frio": 1.2,
+    "registros": 11
   }
 ]
