@@ -16454,17 +16454,17 @@
     "hum_media": 59.7,
     "hum_max": 81.2,
     "hum_min": 38,
-    "presion_med": 1005.3,
+    "presion_med": 1005.2,
     "lluvia_mm": 0.3,
     "lluvia_max_intensidad": 8.9,
     "rad_solar_max": 1248,
     "et_mm": 7.16,
-    "viento_med": 10.1,
+    "viento_med": 10.0,
     "rafaga_max": 40.2,
     "hora_rafaga": "13:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 10.5,
-    "registros": 91
+    "grados_frio": 10.6,
+    "registros": 92
   }
 ]
