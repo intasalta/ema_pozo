@@ -1,17 +1,17 @@
 {
-  "ts": 1797580806,
+  "ts": 1797581706,
   "station_date": "18/12/2026",
-  "station_time": "05:00",
+  "station_time": "05:15",
   "is_wlip": false,
-  "temp_out": 25.3,
+  "temp_out": 25.2,
   "hum_out": 83.0,
   "dew_point": 22.1,
-  "heat_index": 27.1,
-  "wind_chill": 25.3,
-  "thw_index": 27.1,
+  "heat_index": 27.0,
+  "wind_chill": 25.2,
+  "thw_index": 27.0,
   "thsw_index": 25.9,
-  "temp_in": 30.9,
-  "hum_in": 50.0,
+  "temp_in": 31.0,
+  "hum_in": 51.0,
   "wind_speed": 0.0,
   "wind_speed_10m": 0.0,
   "wind_gust_10m": 1.6,
@@ -56,5 +56,5 @@
   "hi_wind_speed": 8.0,
   "hi_monthly_wind_speed": 46.7,
   "hi_yearly_wind_speed": 69.2,
-  "generated_at": "2026-12-18 05:01:41"
+  "generated_at": "2026-12-18 05:16:07"
 }
