@@ -16459,12 +16459,12 @@
     "lluvia_max_intensidad": 8.9,
     "rad_solar_max": 1248,
     "et_mm": 7.19,
-    "viento_med": 9.6,
+    "viento_med": 9.5,
     "rafaga_max": 40.2,
     "hora_rafaga": "13:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 11.1,
-    "registros": 96
+    "grados_frio": 11.2,
+    "registros": 97
   }
 ]
