@@ -16485,9 +16485,9 @@
     "viento_med": 3.9,
     "rafaga_max": 25.7,
     "hora_rafaga": "14:15",
-    "dir_dom": "E",
+    "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 12.6,
-    "registros": 93
+    "grados_frio": 12.8,
+    "registros": 94
   }
 ]
