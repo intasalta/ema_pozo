@@ -16481,13 +16481,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1267,
-    "et_mm": 6.53,
+    "et_mm": 6.55,
     "viento_med": 4.1,
     "rafaga_max": 25.7,
     "hora_rafaga": "14:15",
     "dir_dom": "E",
     "grados_calor": 0.0,
-    "grados_frio": 12.1,
-    "registros": 89
+    "grados_frio": 12.3,
+    "registros": 90
   }
 ]
