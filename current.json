@@ -24,7 +24,7 @@
   "rain_storm": 0.0,
   "rain_month": 29.0,
   "rain_year": 821.2,
-  "et_day": 0.03,
+  "et_day": 0.05,
   "et_month": 86.9,
   "et_year": null,
   "solar_rad": 0.0,
@@ -33,13 +33,13 @@
   "sunset": "20:03",
   "low_outside_temp": 24.8,
   "low_outside_temp_time": "03:00",
-  "hi_outside_temp": 25.3,
+  "hi_outside_temp": 25.5,
   "hi_outside_temp_time": "00:00",
   "low_monthly_outside_temp": 16.2,
   "hi_monthly_outside_temp": 38.9,
   "low_yearly_outside_temp": -1.7,
   "hi_yearly_outside_temp": 42.7,
-  "low_humidity": 79.0,
+  "low_humidity": 78.0,
   "low_hum_time": "00:00",
   "hi_humidity": 80.0,
   "hi_hum_time": "00:45",
@@ -56,5 +56,5 @@
   "hi_wind_speed": 16.1,
   "hi_monthly_wind_speed": 53.1,
   "hi_yearly_wind_speed": 69.2,
-  "generated_at": "2026-12-20 03:01:35"
+  "generated_at": "2026-12-20 03:05:06"
 }
