@@ -16520,8 +16520,8 @@
     "hora_max": "00:00",
     "temp_min": 24.8,
     "hora_min": "03:15",
-    "hum_media": 80.1,
-    "hum_max": 81.4,
+    "hum_media": 80.2,
+    "hum_max": 82.4,
     "hum_min": 77.9,
     "presion_med": 1009.6,
     "lluvia_mm": 0.0,
@@ -16534,6 +16534,6 @@
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 1.7,
-    "registros": 23
+    "registros": 24
   }
 ]
