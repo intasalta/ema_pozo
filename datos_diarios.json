@@ -16505,12 +16505,12 @@
     "lluvia_max_intensidad": 0.3,
     "rad_solar_max": 895,
     "et_mm": 3.48,
-    "viento_med": 14.8,
+    "viento_med": 14.7,
     "rafaga_max": 53.1,
     "hora_rafaga": "00:45",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 6.1,
-    "registros": 93
+    "grados_frio": 6.2,
+    "registros": 94
   }
 ]
