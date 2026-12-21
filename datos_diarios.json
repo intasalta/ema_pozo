@@ -16543,7 +16543,7 @@
     "hora_max": "00:15",
     "temp_min": 24.2,
     "hora_min": "05:30",
-    "hum_media": 86.5,
+    "hum_media": 86.7,
     "hum_max": 91.7,
     "hum_min": 81.5,
     "presion_med": 1010.3,
@@ -16554,9 +16554,9 @@
     "viento_med": 0.0,
     "rafaga_max": 4.8,
     "hora_rafaga": "04:15",
-    "dir_dom": "NNW",
+    "dir_dom": "N",
     "grados_calor": 0.0,
     "grados_frio": 2.2,
-    "registros": 25
+    "registros": 26
   }
 ]
