@@ -16533,7 +16533,7 @@
     "hora_rafaga": "15:00",
     "dir_dom": "ESE",
     "grados_calor": 0.0,
-    "grados_frio": 9.8,
-    "registros": 86
+    "grados_frio": 10.0,
+    "registros": 87
   }
 ]
