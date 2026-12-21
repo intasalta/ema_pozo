@@ -16538,25 +16538,25 @@
   },
   {
     "fecha": "2026-12-21",
-    "temp_media": 29.9,
+    "temp_media": 30.0,
     "temp_max": 39.6,
     "hora_max": "14:45",
     "temp_min": 24.1,
     "hora_min": "06:45",
-    "hum_media": 74.0,
+    "hum_media": 73.5,
     "hum_max": 91.8,
     "hum_min": 42.2,
-    "presion_med": 1009.7,
+    "presion_med": 1009.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1255,
-    "et_mm": 4.24,
-    "viento_med": 3.7,
+    "et_mm": 5.16,
+    "viento_med": 3.8,
     "rafaga_max": 40.2,
     "hora_rafaga": "12:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 7.4,
-    "registros": 61
+    "grados_frio": 7.7,
+    "registros": 62
   }
 ]
