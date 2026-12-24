@@ -16620,12 +16620,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1153,
     "et_mm": 7.37,
-    "viento_med": 6.1,
+    "viento_med": 6.0,
     "rafaga_max": 29.0,
     "hora_rafaga": "09:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 16.0,
-    "registros": 85
+    "grados_frio": 16.2,
+    "registros": 86
   }
 ]
