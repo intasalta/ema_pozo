@@ -16618,14 +16618,14 @@
     "presion_med": 1000.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 577,
+    "rad_solar_max": 629,
     "et_mm": 0.97,
     "viento_med": 6.3,
     "rafaga_max": 29.0,
     "hora_rafaga": "09:15",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 6.4,
-    "registros": 41
+    "grados_frio": 6.5,
+    "registros": 42
   }
 ]
