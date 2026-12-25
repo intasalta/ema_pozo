@@ -16615,17 +16615,17 @@
     "hum_media": 46.2,
     "hum_max": 61.2,
     "hum_min": 35.6,
-    "presion_med": 1001.5,
+    "presion_med": 1001.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1153,
     "et_mm": 7.54,
-    "viento_med": 5.5,
+    "viento_med": 5.4,
     "rafaga_max": 29.0,
     "hora_rafaga": "09:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 18.1,
-    "registros": 96
+    "grados_frio": 18.3,
+    "registros": 97
   }
 ]
