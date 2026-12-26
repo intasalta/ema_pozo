@@ -16661,17 +16661,17 @@
     "hum_media": 48.3,
     "hum_max": 59.8,
     "hum_min": 38.3,
-    "presion_med": 1000.2,
+    "presion_med": 1000.3,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 302,
     "et_mm": 0.74,
-    "viento_med": 5.5,
+    "viento_med": 5.7,
     "rafaga_max": 24.1,
     "hora_rafaga": "01:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.6,
-    "registros": 35
+    "grados_frio": 5.8,
+    "registros": 36
   }
 ]
