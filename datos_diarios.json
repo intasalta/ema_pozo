@@ -16676,12 +16676,12 @@
   },
   {
     "fecha": "2026-12-27",
-    "temp_media": 23.9,
+    "temp_media": 23.8,
     "temp_max": 28.9,
     "hora_max": "15:45",
     "temp_min": 19.8,
     "hora_min": "02:00",
-    "hum_media": 67.7,
+    "hum_media": 67.9,
     "hum_max": 93.1,
     "hum_min": 33.9,
     "presion_med": 1016.7,
@@ -16694,7 +16694,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 5.3,
-    "registros": 92
+    "grados_frio": 5.4,
+    "registros": 93
   }
 ]
