@@ -16704,13 +16704,13 @@
     "hora_max": "00:45",
     "temp_min": 21.6,
     "hora_min": "06:45",
-    "hum_media": 81.8,
+    "hum_media": 81.6,
     "hum_max": 86.5,
     "hum_min": 73.4,
     "presion_med": 1013.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 74,
+    "rad_solar_max": 149,
     "et_mm": 0.03,
     "viento_med": 0.0,
     "rafaga_max": 0.0,
@@ -16718,6 +16718,6 @@
     "dir_dom": "N",
     "grados_calor": 0.0,
     "grados_frio": 1.5,
-    "registros": 34
+    "registros": 35
   }
 ]
