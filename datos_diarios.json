@@ -16703,11 +16703,11 @@
     "temp_max": 23.4,
     "hora_max": "00:45",
     "temp_min": 21.7,
-    "hora_min": "06:15",
+    "hora_min": "06:30",
     "hum_media": 82.2,
     "hum_max": 86.5,
     "hum_min": 73.4,
-    "presion_med": 1013.7,
+    "presion_med": 1013.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -16718,6 +16718,6 @@
     "dir_dom": "N",
     "grados_calor": 0.0,
     "grados_frio": 1.2,
-    "registros": 26
+    "registros": 27
   }
 ]
