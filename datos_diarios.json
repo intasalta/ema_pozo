@@ -16699,7 +16699,7 @@
   },
   {
     "fecha": "2026-12-28",
-    "temp_media": 22.5,
+    "temp_media": 22.4,
     "temp_max": 23.4,
     "hora_max": "00:45",
     "temp_min": 21.8,
@@ -16718,6 +16718,6 @@
     "dir_dom": "N",
     "grados_calor": 0.0,
     "grados_frio": 1.1,
-    "registros": 24
+    "registros": 25
   }
 ]
