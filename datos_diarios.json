@@ -16730,7 +16730,7 @@
     "hum_media": 58.3,
     "hum_max": 73.8,
     "hum_min": 44.8,
-    "presion_med": 1004.8,
+    "presion_med": 1004.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1357,
@@ -16740,7 +16740,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 10.6,
-    "registros": 84
+    "grados_frio": 10.7,
+    "registros": 85
   }
 ]
