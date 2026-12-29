@@ -16711,13 +16711,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1093,
-    "et_mm": 5.64,
+    "et_mm": 5.66,
     "viento_med": 0.0,
     "rafaga_max": 20.9,
     "hora_rafaga": "12:15",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 8.5,
-    "registros": 93
+    "grados_frio": 8.6,
+    "registros": 94
   }
 ]
