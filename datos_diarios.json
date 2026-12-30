@@ -16750,10 +16750,10 @@
     "hora_max": "01:15",
     "temp_min": 25.1,
     "hora_min": "00:15",
-    "hum_media": 82.9,
+    "hum_media": 82.7,
     "hum_max": 91.3,
     "hum_min": 75.6,
-    "presion_med": 1003.0,
+    "presion_med": 1002.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -16763,7 +16763,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 0.8,
-    "registros": 9
+    "grados_frio": 0.9,
+    "registros": 10
   }
 ]
