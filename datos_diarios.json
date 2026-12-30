@@ -16722,7 +16722,7 @@
   },
   {
     "fecha": "2026-12-29",
-    "temp_media": 30.3,
+    "temp_media": 30.4,
     "temp_max": 37.1,
     "hora_max": "16:15",
     "temp_min": 24.9,
@@ -16740,7 +16740,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 11.0,
-    "registros": 87
+    "grados_frio": 11.1,
+    "registros": 88
   }
 ]
