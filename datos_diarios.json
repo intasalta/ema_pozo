@@ -16772,21 +16772,21 @@
     "temp_max": 24.7,
     "hora_max": "00:00",
     "temp_min": 21.7,
-    "hora_min": "08:00",
+    "hora_min": "08:30",
     "hum_media": 79.2,
     "hum_max": 83.8,
     "hum_min": 67.9,
-    "presion_med": 1020.3,
+    "presion_med": 1020.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 49,
+    "rad_solar_max": 69,
     "et_mm": 0.13,
-    "viento_med": 4.7,
+    "viento_med": 4.9,
     "rafaga_max": 25.7,
     "hora_rafaga": "07:00",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 1.6,
-    "registros": 35
+    "grados_frio": 1.7,
+    "registros": 36
   }
 ]
