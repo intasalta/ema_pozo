@@ -16771,10 +16771,10 @@
     "temp_media": 23.0,
     "temp_max": 24.4,
     "hora_max": "00:15",
-    "temp_min": 22.4,
-    "hora_min": "02:15",
-    "hum_media": 77.5,
-    "hum_max": 81.6,
+    "temp_min": 22.3,
+    "hora_min": "04:45",
+    "hum_media": 77.7,
+    "hum_max": 82.8,
     "hum_min": 68.9,
     "presion_med": 1019.8,
     "lluvia_mm": 0.0,
@@ -16787,6 +16787,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.0,
-    "registros": 19
+    "registros": 20
   }
 ]
