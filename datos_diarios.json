@@ -16802,14 +16802,14 @@
     "presion_med": 1017.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 420,
-    "et_mm": 0.2,
-    "viento_med": 4.5,
-    "rafaga_max": 19.3,
-    "hora_rafaga": "02:00",
+    "rad_solar_max": 489,
+    "et_mm": 0.46,
+    "viento_med": 4.6,
+    "rafaga_max": 24.1,
+    "hora_rafaga": "09:00",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 2.4,
-    "registros": 38
+    "registros": 39
   }
 ]
