@@ -16796,13 +16796,13 @@
     "hora_max": "00:00",
     "temp_min": 21.8,
     "hora_min": "06:45",
-    "hum_media": 71.2,
+    "hum_media": 71.5,
     "hum_max": 82.9,
     "hum_min": 60.2,
     "presion_med": 1017.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 121,
+    "rad_solar_max": 193,
     "et_mm": 0.13,
     "viento_med": 4.2,
     "rafaga_max": 19.3,
@@ -16810,6 +16810,6 @@
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 2.1,
-    "registros": 33
+    "registros": 34
   }
 ]
