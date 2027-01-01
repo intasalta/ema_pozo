@@ -16791,12 +16791,12 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 27.8,
+    "temp_media": 27.9,
     "temp_max": 34.9,
     "hora_max": "16:30",
     "temp_min": 21.8,
     "hora_min": "06:45",
-    "hum_media": 60.2,
+    "hum_media": 60.0,
     "hum_max": 82.9,
     "hum_min": 38.6,
     "presion_med": 1016.4,
@@ -16809,7 +16809,7 @@
     "hora_rafaga": "11:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 8.5,
-    "registros": 84
+    "grados_frio": 8.6,
+    "registros": 85
   }
 ]
