@@ -16794,10 +16794,10 @@
     "temp_media": 25.0,
     "temp_max": 26.1,
     "hora_max": "00:00",
-    "temp_min": 24.3,
-    "hora_min": "02:15",
-    "hum_media": 64.0,
-    "hum_max": 67.4,
+    "temp_min": 24.2,
+    "hora_min": "03:15",
+    "hum_media": 64.3,
+    "hum_max": 68.3,
     "hum_min": 60.2,
     "presion_med": 1017.0,
     "lluvia_mm": 0.0,
@@ -16809,7 +16809,7 @@
     "hora_rafaga": "02:00",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 1.1,
-    "registros": 14
+    "grados_frio": 1.2,
+    "registros": 15
   }
 ]
