@@ -16776,17 +16776,17 @@
     "hum_media": 66.3,
     "hum_max": 83.8,
     "hum_min": 41.7,
-    "presion_med": 1019.2,
+    "presion_med": 1019.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1420,
-    "et_mm": 5.13,
-    "viento_med": 5.5,
+    "et_mm": 5.16,
+    "viento_med": 5.4,
     "rafaga_max": 25.7,
     "hora_rafaga": "07:00",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 6.7,
-    "registros": 88
+    "grados_frio": 6.9,
+    "registros": 90
   }
 ]
