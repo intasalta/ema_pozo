@@ -16819,7 +16819,7 @@
     "hora_max": "14:45",
     "temp_min": 23.4,
     "hora_min": "06:00",
-    "hum_media": 69.4,
+    "hum_media": 69.2,
     "hum_max": 88.8,
     "hum_min": 52.0,
     "presion_med": 1016.0,
@@ -16832,7 +16832,7 @@
     "hora_rafaga": "11:45",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 5.9,
-    "registros": 62
+    "grados_frio": 6.0,
+    "registros": 63
   }
 ]
