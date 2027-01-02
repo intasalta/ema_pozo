@@ -16827,12 +16827,12 @@
     "lluvia_max_intensidad": 2.8,
     "rad_solar_max": 867,
     "et_mm": 0.91,
-    "viento_med": 4.1,
+    "viento_med": 4.3,
     "rafaga_max": 22.5,
     "hora_rafaga": "09:45",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 3.5,
-    "registros": 42
+    "grados_frio": 3.7,
+    "registros": 44
   }
 ]
